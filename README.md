@@ -8,7 +8,7 @@ It is a sister of **[Wall of Museums](https://servantsofknowledge.github.io/wall
 
 ## Two layers
 
-- **The world map** (`data/world-science-centres.json`, built by `tools/world_science_centres.py`): every item on Wikidata that is a planetarium, science centre, science museum, astronomical or public observatory, or space centre (or a direct subclass of one) and has coordinates. Refreshed every Monday by `.github/workflows/world-science-centres.yml`, which also adds states and cities (`tools/places.py`), photos and websites (`tools/photos.py`) and logos (`tools/logos.py`). It ships empty: the first push to `main` fills it.
+- **The world map** (`data/world-science-centres.json`, built by `tools/world_science_centres.py`): every item on Wikidata that is a planetarium, science centre, science museum, public observatory or space centre (or a direct subclass of one) and has coordinates. Refreshed every Monday by `.github/workflows/world-science-centres.yml`, which also adds states and cities (`tools/places.py`), photos and websites (`tools/photos.py`) and logos (`tools/logos.py`). It ships empty: the first push to `main` fills it.
 - **The wall** (`data/science-centres.json`, built by `tools/science_centres.py`): a hand-picked list of 82 places in 36 countries, from the Nehru planetariums, Science City Kolkata and Jantar Mantar to the Eise Eisinga Planetarium, Griffith Observatory, the Adler, Miraikan, ALMA and Questacon. Each has a short description, one treasure to look for where there is one, and its shows and events.
 
 All data work runs in GitHub Actions: the weekly world refresh, logos on wall changes, a weekly copy of wall photos (`photo-copies.yml`) and daily news (`news.yml`).

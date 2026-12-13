@@ -17,7 +17,7 @@ CLOSED = {'Q7433553',    # Science Gallery Dublin, closed 2022
           'Q124618436'}  # Science Gallery Atlanta, now pop-ups only, no gallery
 
 UA = {'User-Agent': 'wall-of-science-centres-data/1.0 (open data project)', 'Accept': 'application/sparql-results+json'}
-ROOTS = ['planetarium', 'science centre', 'science center', 'science museum', 'public observatory', 'astronomical observatory', 'space center']
+ROOTS = ['planetarium', 'science centre', 'science center', 'science museum', 'public observatory', 'space center']  # research observatories belong to the Wall of Observatories
 # Order matters: first match wins.
 KINDS = [('planetarium', r'planetari'),
          ('space', r'observator|space|astronom|aerospace|rocket'),
