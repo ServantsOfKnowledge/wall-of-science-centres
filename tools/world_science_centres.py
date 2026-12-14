@@ -86,7 +86,7 @@ def main(out):
         fetch(order[i:i + 40], classes, seen)
     assert len(seen) > 1000, f'only {len(seen)} places: refusing to overwrite'
     json.dump({'source': 'Wikidata (CC0)', 'retrieved': date.today().isoformat(), 'count': len(seen), 'fields': ['name', 'lat', 'lon', 'country', 'wikidata', 'kind'],
-               'centres': sorted(seen.values())}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
+               'science-centres': sorted(seen.values())}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(len(seen), 'places from', len(classes), 'classes')
 
 

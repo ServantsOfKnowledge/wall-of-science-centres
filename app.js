@@ -397,10 +397,10 @@ $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('de
 addEventListener('hashchange', route);
 document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.remove(); }, true);
 
-Promise.all([fetch('data/science-centres.json').then(r => r.json()), fetch('data/world-science-centres.json').then(r => r.ok ? r.json() : { centres: [] }).catch(() => ({ centres: [] })), fetch('data/logos.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), fetch('data/photos.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([wallData, world, logos, photos]) => {
+Promise.all([fetch('data/science-centres.json').then(r => r.json()), fetch('data/world-science-centres.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), fetch('data/logos.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), fetch('data/photos.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([wallData, world, logos, photos]) => {
   LOGOS = logos; PHOTOS = photos;
   const onWall = new Set(wallData['science-centres'].map(a => a.wikidata).filter(Boolean));
-  A = wallData['science-centres'].map(a => ({ ...a, events: a.events || [] })); DAYS = wallData.days || []; const dup = sameAs(A); WORLD = [...(world.centres || [])].filter(w => !onWall.has(w[4]) && !dup(w[0], w[1], w[2])); WV = WORLD; WC = (world.fields || []).indexOf('city'); WS = (world.fields || []).indexOf('state'); WI = (world.fields || []).indexOf('image'); WK = (world.fields || []).indexOf('kind');
+  A = wallData['science-centres'].map(a => ({ ...a, events: a.events || [] })); DAYS = wallData.days || []; const dup = sameAs(A); WORLD = [...(world['science-centres'] || world.centres || [])].filter(w => !onWall.has(w[4]) && !dup(w[0], w[1], w[2])); WV = WORLD; WC = (world.fields || []).indexOf('city'); WS = (world.fields || []).indexOf('state'); WI = (world.fields || []).indexOf('image'); WK = (world.fields || []).indexOf('kind');
   if (WK >= 0) for (const w of WORLD) if (w[WK] === OTHER) w[WK] = kindOf(w[0]);
   byId = Object.fromEntries(A.map(a => [a.id, a])); DECK = shuffle(A.filter(a => a.treasure)); savePass();
   $('n-wall').textContent = A.length; $('n-countries').textContent = new Set(A.map(a => a.country)).size;
