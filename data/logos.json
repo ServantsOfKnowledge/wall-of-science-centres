@@ -11,9 +11,17 @@
 "from": "https://armagh.space/favicon.ico",
 "src": "assets/logos/armagh.ico"
 },
+"beijing-pl": {
+"from": "https://icons.duckduckgo.com/ip3/www.bjp.org.cn.ico",
+"src": "assets/logos/beijing-pl.ico"
+},
 "bibalex-pl": {
 "from": "https://www.bibalex.org/favicon.ico",
 "src": "assets/logos/bibalex-pl.ico"
+},
+"bloomfield": {
+"from": "https://www.mada.org.il/favicon.ico",
+"src": "assets/logos/bloomfield.ico"
 },
 "cern": {
 "from": "https://visit.cern/wp-content/themes/cern/public/images/LogoOutlinel-Blue.jpg",
@@ -71,6 +79,10 @@
 "from": "https://griffithobservatory.lacity.gov/wp-content/themes/griffith/images/favicon.png",
 "src": "assets/logos/griffith.png"
 },
+"gwacheon": {
+"from": "https://www.sciencecenter.go.kr/gnsm/favicon.ico",
+"src": "assets/logos/gwacheon.ico"
+},
 "hamburg-pl": {
 "from": "https://icons.duckduckgo.com/ip3/www.planetarium-hamburg.de.ico",
 "src": "assets/logos/hamburg-pl.ico"
@@ -80,8 +92,8 @@
 "src": "assets/logos/hayden.ico"
 },
 "heureka": {
-"from": "https://www.heureka.fi/cdn/shop/files/H_pieni.png?crop=center&height=32&v=1755776728&width=32",
-"src": "assets/logos/heureka.jpg"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Heureka_logo.png/330px-Heureka_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/heureka.png"
 },
 "houston": {
 "from": "https://spacecenter.org/wp-content/uploads/2022/06/SCHFavicon1-300x300.png",
@@ -127,17 +139,25 @@
 "from": "https://www.mim.cl/favicon.ico?favicon.1i7-pwggp_6dx.ico",
 "src": "assets/logos/mim.ico"
 },
+"mind": {
+"from": "https://static2.themindmuseum.org/apple-touch-icon.png",
+"src": "assets/logos/mind.png"
+},
 "miraikan": {
 "from": "https://www.miraikan.jst.go.jp/_assets/img/global/apple-touch-icon.png",
 "src": "assets/logos/miraikan.png"
+},
+"moscow-pl": {
+"from": "http://www.planetarium-moscow.ru/html/img/icons/apple-touch-icon.png",
+"src": "assets/logos/moscow-pl.png"
 },
 "motf": {
 "from": "https://museumofthefuture.ae/favicon.ico",
 "src": "assets/logos/motf.ico"
 },
 "msi": {
-"from": "https://www.griffinmsi.org/favicon.ico",
-"src": "assets/logos/msi.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Griffin_Museum_of_Science_and_Industry_logo.svg/330px-Griffin_Museum_of_Science_and_Industry_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/msi.png"
 },
 "nagoya": {
 "from": "https://icons.duckduckgo.com/ip3/www.ncsm.city.nagoya.jp.ico",
@@ -151,6 +171,10 @@
 "from": "https://www.nehrucentremumbai.in/wp-content/uploads/2023/09/cropped-NC-Logo-Icon_512x512px-180x180.png",
 "src": "assets/logos/nehru-mumbai.png"
 },
+"nehru-sc": {
+"from": "https://nehrusciencecentre.gov.in/wp-content/uploads/2025/02/NCSM-Logo-460x460-1-300x300.png",
+"src": "assets/logos/nehru-sc.png"
+},
 "nemo": {
 "from": "https://www.nemosciencemuseum.nl/img/favicon/apple-touch-icon.png",
 "src": "assets/logos/nemo.png"
@@ -158,6 +182,10 @@
 "papalote": {
 "from": "https://www.papalote.org.mx/wp-content/uploads/2023/10/cropped-favicon-chapultepec-180x180.png",
 "src": "assets/logos/papalote.png"
+},
+"pilikula": {
+"from": "https://upload.wikimedia.org/wikipedia/commons/5/53/SVP_at_Pilikula_in_Mangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+"src": "assets/logos/pilikula.jpg"
 },
 "questacon": {
 "from": "https://www.questacon.edu.au/favicon.ico",
@@ -177,11 +205,15 @@
 },
 "spaceplace": {
 "from": "https://www.museumswellington.org.nz/wp-content/uploads/2023/05/logo-minimal.png",
-"src": "assets/logos/spaceplace.png"
+"src": "assets/logos/spaceplace.webp"
 },
 "sydney-obs": {
 "from": "https://icons.duckduckgo.com/ip3/powerhouse.com.au.ico",
 "src": "assets/logos/sydney-obs.ico"
+},
+"taipei-astro": {
+"from": "https://www-ws.gov.taipei/001/Upload/439/sites/defaulticon/e183231a-05d3-40a3-96a3-4e7144c23340.png",
+"src": "assets/logos/taipei-astro.png"
 },
 "tekapo": {
 "from": "https://darkskyproject.co.nz/_resources/themes/darkskyproject/images/icons/apple-icon-180x180.png",
@@ -194,5 +226,9 @@
 "universum": {
 "from": "https://www.universum.unam.mx/apple-touch-icon.png",
 "src": "assets/logos/universum.png"
+},
+"vbo": {
+"from": "https://www.iiap.res.in/static/images/favicon_1.gif",
+"src": "assets/logos/vbo.gif"
 }
 }
