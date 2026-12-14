@@ -1,1 +1,198 @@
-{}
+{
+"adler": {
+"from": "https://www.adlerplanetarium.org/wp-content/uploads/fbrfg/apple-touch-icon.png",
+"src": "assets/logos/adler.png"
+},
+"alma": {
+"from": "https://www.almaobservatory.org/wp-content/themes/alma-v3.0/favicon.png",
+"src": "assets/logos/alma.png"
+},
+"armagh": {
+"from": "https://armagh.space/favicon.ico",
+"src": "assets/logos/armagh.ico"
+},
+"bibalex-pl": {
+"from": "https://www.bibalex.org/favicon.ico",
+"src": "assets/logos/bibalex-pl.ico"
+},
+"cern": {
+"from": "https://visit.cern/wp-content/themes/cern/public/images/LogoOutlinel-Blue.jpg",
+"src": "assets/logos/cern.jpg"
+},
+"cite": {
+"from": "https://www.cite-sciences.fr/fileadmin/fileadmin_CSI/fichiers/accueil/_images/logos_du_site/cite_blanc.svg",
+"src": "assets/logos/cite.svg"
+},
+"copernicus": {
+"from": "https://www.kopernik.org.pl/themes/custom/cnk/static/favicon/apple-touch-icon.png",
+"src": "assets/logos/copernicus.png"
+},
+"cosmocaixa": {
+"from": "https://icons.duckduckgo.com/ip3/cosmocaixa.org.ico",
+"src": "assets/logos/cosmocaixa.ico"
+},
+"deutsches": {
+"from": "https://www.deutsches-museum.de/_assets/909240caffe3cf31712d917b62241ed3/Frontend/Build/assets/icons/favicons/favicon.png",
+"src": "assets/logos/deutsches.png"
+},
+"eisinga": {
+"from": "https://www.eisinga-planetarium.nl/wp-content/uploads/2020/06/cropped-planetarium-icon-1-180x180.png",
+"src": "assets/logos/eisinga.png"
+},
+"experimentarium": {
+"from": "https://www.experimentarium.dk/apple-touch-icon.png",
+"src": "assets/logos/experimentarium.png"
+},
+"explora": {
+"from": "https://www.parqueexplora.org/favicon.ico",
+"src": "assets/logos/explora.ico"
+},
+"exploratorium": {
+"from": "https://icons.duckduckgo.com/ip3/www.exploratorium.edu.ico",
+"src": "assets/logos/exploratorium.ico"
+},
+"franklin": {
+"from": "https://fi.edu/themes/custom/simplytheme/src/img/favicons/apple-touch-icon-180x180.png",
+"src": "assets/logos/franklin.png"
+},
+"galileo": {
+"from": "https://entradasba.buenosaires.gob.ar/legacy/images/favicons/favicon.ico",
+"src": "assets/logos/galileo.ico"
+},
+"glasgow-sc": {
+"from": "https://www.glasgowsciencecentre.org/favicon/apple-icon-180x180.png",
+"src": "assets/logos/glasgow-sc.png"
+},
+"greenwich": {
+"from": "https://www.rmg.co.uk/apple-touch-icon.png",
+"src": "assets/logos/greenwich.png"
+},
+"griffith": {
+"from": "https://griffithobservatory.lacity.gov/wp-content/themes/griffith/images/favicon.png",
+"src": "assets/logos/griffith.png"
+},
+"hamburg-pl": {
+"from": "https://icons.duckduckgo.com/ip3/www.planetarium-hamburg.de.ico",
+"src": "assets/logos/hamburg-pl.ico"
+},
+"hayden": {
+"from": "https://icons.duckduckgo.com/ip3/www.amnh.org.ico",
+"src": "assets/logos/hayden.ico"
+},
+"heureka": {
+"from": "https://www.heureka.fi/cdn/shop/files/H_pieni.png?crop=center&height=32&v=1755776728&width=32",
+"src": "assets/logos/heureka.jpg"
+},
+"houston": {
+"from": "https://spacecenter.org/wp-content/uploads/2022/06/SCHFavicon1-300x300.png",
+"src": "assets/logos/houston.png"
+},
+"iziko-pl": {
+"from": "https://www.iziko.org.za/wp-content/uploads/2021/12/favicon.jpg",
+"src": "assets/logos/iziko-pl.jpg"
+},
+"jena": {
+"from": "https://planetarium-jena.de/wp-content/themes/zeiss-planetarium/library/images/apple-icon-touch.png",
+"src": "assets/logos/jena.png"
+},
+"jodrell": {
+"from": "https://jodrellbank.net/wp-content/uploads/2026/10/jodrell-favicon-512-300x300.png",
+"src": "assets/logos/jodrell.png"
+},
+"ksc": {
+"from": "https://www.kennedyspacecenter.com/images/apple-touch-icon.png",
+"src": "assets/logos/ksc.png"
+},
+"leonardo": {
+"from": "https://www.museoscienza.org/assets/images/icons/favicons/apple-touch-icon-180x180.png",
+"src": "assets/logos/leonardo.png"
+},
+"lowell": {
+"from": "https://lowell.edu/wp-content/uploads/2026/06/cropped-lowelllogo_icon-180x180.png",
+"src": "assets/logos/lowell.png"
+},
+"maloka": {
+"from": "https://icons.duckduckgo.com/ip3/www.maloka.org.ico",
+"src": "assets/logos/maloka.png"
+},
+"mcdonald": {
+"from": "https://mcdonaldobservatory.org/wp-content/themes/mdo/images/favicon.png",
+"src": "assets/logos/mcdonald.png"
+},
+"melbourne-pl": {
+"from": "https://icons.duckduckgo.com/ip3/museumsvictoria.com.au.ico",
+"src": "assets/logos/melbourne-pl.png"
+},
+"mim": {
+"from": "https://www.mim.cl/favicon.ico?favicon.1i7-pwggp_6dx.ico",
+"src": "assets/logos/mim.ico"
+},
+"miraikan": {
+"from": "https://www.miraikan.jst.go.jp/_assets/img/global/apple-touch-icon.png",
+"src": "assets/logos/miraikan.png"
+},
+"motf": {
+"from": "https://museumofthefuture.ae/favicon.ico",
+"src": "assets/logos/motf.ico"
+},
+"msi": {
+"from": "https://www.griffinmsi.org/favicon.ico",
+"src": "assets/logos/msi.ico"
+},
+"nagoya": {
+"from": "https://icons.duckduckgo.com/ip3/www.ncsm.city.nagoya.jp.ico",
+"src": "assets/logos/nagoya.ico"
+},
+"nasm": {
+"from": "https://airandspace.si.edu/themes/nasm_theme/apple-touch-icon.png",
+"src": "assets/logos/nasm.png"
+},
+"nehru-mumbai": {
+"from": "https://www.nehrucentremumbai.in/wp-content/uploads/2023/09/cropped-NC-Logo-Icon_512x512px-180x180.png",
+"src": "assets/logos/nehru-mumbai.png"
+},
+"nemo": {
+"from": "https://www.nemosciencemuseum.nl/img/favicon/apple-touch-icon.png",
+"src": "assets/logos/nemo.png"
+},
+"papalote": {
+"from": "https://www.papalote.org.mx/wp-content/uploads/2023/10/cropped-favicon-chapultepec-180x180.png",
+"src": "assets/logos/papalote.png"
+},
+"questacon": {
+"from": "https://www.questacon.edu.au/favicon.ico",
+"src": "assets/logos/questacon.ico"
+},
+"saao": {
+"from": "https://saao.ac.za/wp-content/uploads/2019/04/ico-nrf.png",
+"src": "assets/logos/saao.png"
+},
+"sciencemuseum": {
+"from": "https://www.sciencemuseum.org.uk/themes/smg_sci/apple-touch-icon.png",
+"src": "assets/logos/sciencemuseum.png"
+},
+"scienceworld": {
+"from": "https://www.scienceworld.ca/wp-content/uploads/sw_favicon_156x156.png",
+"src": "assets/logos/scienceworld.png"
+},
+"spaceplace": {
+"from": "https://www.museumswellington.org.nz/wp-content/uploads/2023/05/logo-minimal.png",
+"src": "assets/logos/spaceplace.png"
+},
+"sydney-obs": {
+"from": "https://icons.duckduckgo.com/ip3/powerhouse.com.au.ico",
+"src": "assets/logos/sydney-obs.ico"
+},
+"tekapo": {
+"from": "https://darkskyproject.co.nz/_resources/themes/darkskyproject/images/icons/apple-icon-180x180.png",
+"src": "assets/logos/tekapo.png"
+},
+"universeum": {
+"from": "https://www.universeum.se/sites/cb_universeum/files/favicon_3.png",
+"src": "assets/logos/universeum.png"
+},
+"universum": {
+"from": "https://www.universum.unam.mx/apple-touch-icon.png",
+"src": "assets/logos/universum.png"
+}
+}
