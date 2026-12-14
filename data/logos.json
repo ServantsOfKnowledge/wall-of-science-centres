@@ -64,8 +64,8 @@
 "src": "assets/logos/franklin.png"
 },
 "galileo": {
-"from": "https://entradasba.buenosaires.gob.ar/legacy/images/favicons/favicon.ico",
-"src": "assets/logos/galileo.ico"
+"from": "https://entradasba.buenosaires.gob.ar/images/favicons/favicon.svg",
+"src": "assets/logos/galileo.svg"
 },
 "glasgow-sc": {
 "from": "https://www.glasgowsciencecentre.org/favicon/apple-icon-180x180.png",
