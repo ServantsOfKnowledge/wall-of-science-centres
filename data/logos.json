@@ -20,7 +20,7 @@
 "src": "assets/logos/bibalex-pl.ico"
 },
 "bloomfield": {
-"from": "https://www.mada.org.il/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.mada.org.il.ico",
 "src": "assets/logos/bloomfield.ico"
 },
 "cern": {
@@ -64,8 +64,8 @@
 "src": "assets/logos/franklin.png"
 },
 "galileo": {
-"from": "https://entradasba.buenosaires.gob.ar/images/favicons/favicon.svg",
-"src": "assets/logos/galileo.svg"
+"from": "https://entradasba.buenosaires.gob.ar/legacy/images/favicons/favicon.ico",
+"src": "assets/logos/galileo.ico"
 },
 "glasgow-sc": {
 "from": "https://www.glasgowsciencecentre.org/favicon/apple-icon-180x180.png",
@@ -146,6 +146,10 @@
 "miraikan": {
 "from": "https://www.miraikan.jst.go.jp/_assets/img/global/apple-touch-icon.png",
 "src": "assets/logos/miraikan.png"
+},
+"montreal-pl": {
+"from": "https://icons.duckduckgo.com/ip3/espacepourlavie.ca.ico",
+"src": "assets/logos/montreal-pl.png"
 },
 "moscow-pl": {
 "from": "http://www.planetarium-moscow.ru/html/img/icons/apple-touch-icon.png",
