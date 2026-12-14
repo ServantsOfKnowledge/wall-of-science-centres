@@ -336,7 +336,7 @@ def build(out):
         assert -90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180, r['id']
         for e in r['events']:
             assert e.get('m') is None or 1 <= e['m'] <= 12, r['id']
-    json.dump({'centres': [{k: v for k, v in r.items() if v is not None} for r in rows], 'days': DAYS}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'science-centres': [{k: v for k, v in r.items() if v is not None} for r in rows], 'days': DAYS}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(len(rows), 'places', len({r['country'] for r in rows}), 'countries')
 
 if __name__ == '__main__':
